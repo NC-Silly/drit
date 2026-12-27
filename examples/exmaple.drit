@@ -1,0 +1,19 @@
+new a = 1
+new string = "string"
+new bool = false
+-- exmaple comment the bool can also be true
+
+function (test(name,age)
+print(name,age)
+end)
+
+test(jonathen,28)
+
+print(1+1)
+print(1*1)
+print(1^1)
+print(math.huge)
+print(math.random(?,?))
+print(math.pi)
+print(math.sin())
+print(a)
